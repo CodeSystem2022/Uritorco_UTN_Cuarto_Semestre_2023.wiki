@@ -30,3 +30,20 @@ Antes de comenzar, asegúrense de tener lo siguiente instalado:
 * Servidor web (por ejemplo, Apache)
 * Base de datos MySQL
 * [Composer](https://getcomposer.org/) para la gestión de paquetes PHP
+
+## Instalación
+Clona el repositorio:
+
+`git clone https://github.com/your-username/delta-bike-ecommerce.git`
+
+Instala las dependencias usando Composer:
+
+`cd delta-bike-ecommerce`
+`composer install`
+
+* Configura la conexión a la base de datos en config.php.
+* Hay que crear una base de datos llamada "tienda_online" (sin las comillas), y crear las tablas que ven en la imagen.
+![base](https://github.com/CodeSystem2022/Uritorco_UTN_Cuarto_Semestre_2023/assets/16231154/330e293c-503d-4efc-b153-b29044b1cc5c)
+* Inicia tu servidor web.
+* Visita la aplicación en tu navegador web.
+
