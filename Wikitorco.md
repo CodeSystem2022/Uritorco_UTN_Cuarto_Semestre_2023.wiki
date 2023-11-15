@@ -8,19 +8,19 @@ Catálogo de Productos:
 Visualiza información detallada del producto e imágenes.
 Carrito de Compras:
 
-###Agrega productos al carrito.
+### Agrega productos al carrito.
 Ajusta cantidades y elimina elementos.
 Cuentas de Usuario:
 
-###Crea cuentas para una experiencia de compra personalizada.
+### Crea cuentas para una experiencia de compra personalizada.
 Visualiza el historial de pedidos y gestiona detalles de la cuenta.
 Proceso de Pago:
 
-###Proceso de pago seguro y eficiente.
+### Proceso de pago seguro y eficiente.
 Múltiples opciones de pago.
 Diseño Responsivo:
 
-###Accede a la plataforma de comercio electrónico en varios dispositivos.
+### Accede a la plataforma de comercio electrónico en varios dispositivos.
 
 #Inicio Rápido
 ##Requisitos
