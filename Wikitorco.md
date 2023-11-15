@@ -1,5 +1,5 @@
 ## Visión General
-El proyecto Delta Bike eCommerce es una plataforma basada en web desarrollada con PHP, Bootstrap y JavaScript. Su objetivo es proporcionar una experiencia de compra en línea para clientes interesados en adquirir bicicletas y accesorios relacionados de la tienda Delta Bike en Tigre, Argentina.
+**El proyecto Delta Bike eCommerce es una plataforma basada en web desarrollada con PHP, Bootstrap y JavaScript. Su objetivo es proporcionar una experiencia de compra en línea para clientes interesados en adquirir bicicletas y accesorios relacionados de la tienda Delta Bike en Tigre, Argentina.**
 
 ## Características
 Catálogo de Productos:
