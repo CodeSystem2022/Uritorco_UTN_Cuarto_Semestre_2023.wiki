@@ -22,9 +22,9 @@ Diseño Responsivo:
 
 ### Accede a la plataforma de comercio electrónico en varios dispositivos.
 
-#Inicio Rápido
-##Requisitos
-Antes de comenzar, asegúrate de tener lo siguiente instalado:
+# Inicio Rápido
+## Requisitos
+Antes de comenzar, asegúrense de tener lo siguiente instalado:
 
 * PHP
 * Servidor web (por ejemplo, Apache)
