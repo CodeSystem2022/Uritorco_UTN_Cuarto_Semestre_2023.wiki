@@ -48,7 +48,7 @@ Instala las dependencias usando Composer:
 * Inicia tu servidor web.
 * Visita la aplicación en tu navegador web.
 
-##Tecnologías Utilizadas
-### PHP: Lenguaje de script en el lado del servidor.
-### Bootstrap: Marco de diseño frontend para diseño responsivo.
-### JavaScript: Scripting en el lado del cliente para una mayor interactividad.
+## Tecnologías Utilizadas
+* **PHP: Lenguaje de script en el lado del servidor.**
+* **Bootstrap: Marco de diseño frontend para diseño responsivo.**
+* **JavaScript: Scripting en el lado del cliente para una mayor interactividad.**
